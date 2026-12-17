@@ -131,6 +131,11 @@ def est_equipe_complete(equipe):
 #       retirer l'objet de l'inventaire
 #     Ajouter un evenement "message" pour l'affichage du tour
 #   chance de gagner un objet aleatoire apres une vague gagnee
+#              SOINS
+#   Faire que les monstres lachent aléatoirement des potions de soin apres une vague gagnee
+#   en fonction du monstre vaincu, le joueur peut recuperer une potion plus ou moins puissante
+#   la potion est ajoutee a l'inventaire du joueur
+#   elle est supprimee de l'inventaire si le personnage l'utilise ou si le joueur quitte la partie
 def recuperer_persos_db(db):
     return list(db["personnages"].find())
 
@@ -383,6 +388,8 @@ def effacer_console():
 #     Faire choisir une save au joueur (recuperer_choix_valide)
 #     Reconstruire le Joueur (nom, vague) et l'equipe (PV, equipement)
 #     Relancer la boucle de combat a partir de la vague sauvegardee
+
+
 
 MENU = [
     "Lancer Jeu",
