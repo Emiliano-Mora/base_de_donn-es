@@ -1,0 +1,14 @@
+_id,ennemi,ATK,DEF,PV
+6afece1556d53523fd02a1cb,Gobelin,10,5,50
+6afece1556d53523fd02a1cc,Orc,20,8,100
+6afece1556d53523fd02a1cd,Troll,17,10,120
+6afece1556d53523fd02a1ce,Blob,5,3,10
+6afece1556d53523fd02a1cf,Squelette,15,7,40
+6afece1556d53523fd02a1d0,Zombie,7,7,60
+6afece1556d53523fd02a1d1,Kobold,4,3,30
+6afece1556d53523fd02a1d2,Loup-garou,13,13,130
+6afece1556d53523fd02a1d3,Vampire,20,12,150
+6afece1556d53523fd02a1d4,Spectre,18,10,100
+6afece1556d53523fd02a1d5,Gnoll,14,7,75
+6afece1556d53523fd02a1d6,Harpie,16,5,75
+6afece1556d53523fd02a1d7,Minotaure,25,12,120

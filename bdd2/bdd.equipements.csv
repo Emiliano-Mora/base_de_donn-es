@@ -1,0 +1,38 @@
+equipement,type,ATK,DEF,PV,soin_pv,soin_pct
+Dague rouillée,arme,5,0,0,0,0
+Couteau de chasse,arme,6,0,0,0,0
+Gourdin,arme,8,0,0,0,0
+Épée courte,arme,10,0,0,0,0
+Hache de bûcheron,arme,12,0,0,0,0
+Arc court,arme,13,0,0,0,0
+Masse d'armes,arme,15,0,0,0,0
+Épée longue,arme,17,0,0,0,0
+Lance de garde,arme,18,0,0,0,0
+Arbalète,arme,20,0,0,0,0
+Hache de guerre,arme,22,0,0,0,0
+Rapière,arme,23,0,0,0,0
+Bâton runique,arme,25,0,0,0,0
+Épée à deux mains,arme,26,0,0,0,0
+Arc elfique,arme,28,0,0,0,0
+Marteau de guerre,arme,29,0,0,0,0
+Lame maudite,arme,30,0,0,0,0
+Épée sacrée,arme,30,0,0,0,0
+Tunique de cuir,armure,0,5,0,0,0
+Gilet renforcé,armure,0,7,0,0,0
+Casque de fer,armure,0,9,0,0,0
+Bouclier de bois,armure,0,11,0,0,0
+Cotte de mailles,armure,0,14,0,0,0
+Brassards d'acier,armure,0,16,0,0,0
+Bouclier de fer,armure,0,18,0,0,0
+Armure de plates,armure,0,21,0,0,0
+Heaume de chevalier,armure,0,24,0,0,0
+Bouclier tour,armure,0,26,0,0,0
+Armure runique,armure,0,28,0,0,0
+Armure sacrée,armure,0,30,0,0,0
+Potion,soin,0,0,0,20,0
+Super potion,soin,0,0,0,50,0
+Hyper potion,soin,0,0,0,100,0
+Potion max,soin,0,0,0,0,100
+Rappel,reanimation,0,0,0,0,25
+Super rappel,reanimation,0,0,0,0,50
+Rappel max,reanimation,0,0,0,0,100
