@@ -119,18 +119,6 @@ def est_equipe_complete(equipe):
     return len(equipe) >= TAILLE_EQUIPE
 
 
-# APPARITION DES MONSTRES
-#   en fonction de la vague, faire apparaitre un monstre plus ou moins fort
-#   liste des monstres dans la DB : nom, PV, ATK, DEF, rarete (1 à 5)
-#   toutes les x vagues, faire apparaitre un boss (rarete 5)
-#   sinon, limite rarete 4
-
-# APPARITION MULTIPLES
-#   faire apparaitre plusieurs monstres par vague (2 ou 3)
-#   faire apparaitre plusieurs monstres de rarete 1 ou 2
-#   si vague de boss, faire apparaitre un seul monstre de rarete 5
-
-
 #           EQUIPEMENTS ET OBJETS
 #   Importer les objets depuis la DB (collection "objets")
 #     chaque objet : nom, type (arme, armure, potion), bonus ATK, bonus DEF, bonus PV
@@ -217,6 +205,17 @@ def recuperer_membres_en_vie(equipe):
     return membres_en_vie
 
 
+# APPARITION DES MONSTRES
+#   en fonction de la vague, faire apparaitre un monstre plus ou moins fort
+#   liste des monstres dans la DB : nom, PV, ATK, DEF, rarete (1 à 5)
+#   toutes les x vagues, faire apparaitre un boss (rarete 5)
+#   sinon, limite rarete 4
+
+# APPARITION MULTIPLES
+#   faire apparaitre plusieurs monstres par vague (2 ou 3)
+#   faire apparaitre plusieurs monstres de rarete 1 ou 2
+#   si vague de boss, faire apparaitre un seul monstre de rarete 5
+
 # CHOIX DE LA CIBLE LORS D'UNE ATTAQUE
 #   Aujourd'hui le monstre choisit une cible au hasard (choisir_cible_dans_equipe)
 #   Pour le joueur, quand un membre de l'equipe attaque :
@@ -228,6 +227,7 @@ def recuperer_membres_en_vie(equipe):
 #   Appeler ce choix pour chaque membre en vie avant infliger_degats
 #   Si plusieurs monstres par vague : la vague se termine quand tous sont morts
 #   Option : permettre au monstre de cibler le membre le plus faible plutot qu'au hasard
+
 def equipe_attaque_monstre(membres_en_vie, monstre):
     evenements = []
     for membre in membres_en_vie:
@@ -297,16 +297,17 @@ def jouer_tour_combat(joueur, equipe, monstre):
     evenements += monstre_attaque_equipe(monstre, equipe)
 
     afficher_evenements(joueur, evenements)
-    
+
 
 def lancer_vague(joueur, equipe, monstre):
     while est_entite_en_vie(monstre) and est_equipe_en_vie(equipe):
         choix = recuperer_choix_tour()
+
         if choix == 1:
             jouer_tour_combat(joueur, equipe, monstre)
             pause_entre_tours()
         elif choix == 2:
-            # Objet, rien pour l'instant
+            # Objet : pas encore implemente, retour au choix des options
             pass
         elif choix == 3:
             quitter_sans_sauvegarder()
