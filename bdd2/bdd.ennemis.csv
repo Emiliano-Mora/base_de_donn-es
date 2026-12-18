@@ -1,14 +1,26 @@
-_id,ennemi,ATK,DEF,PV
-6afece1556d53523fd02a1cb,Gobelin,10,5,50
-6afece1556d53523fd02a1cc,Orc,20,8,100
-6afece1556d53523fd02a1cd,Troll,17,10,120
-6afece1556d53523fd02a1ce,Blob,5,3,10
-6afece1556d53523fd02a1cf,Squelette,15,7,40
-6afece1556d53523fd02a1d0,Zombie,7,7,60
-6afece1556d53523fd02a1d1,Kobold,4,3,30
-6afece1556d53523fd02a1d2,Loup-garou,13,13,130
-6afece1556d53523fd02a1d3,Vampire,20,12,150
-6afece1556d53523fd02a1d4,Spectre,18,10,100
-6afece1556d53523fd02a1d5,Gnoll,14,7,75
-6afece1556d53523fd02a1d6,Harpie,16,5,75
-6afece1556d53523fd02a1d7,Minotaure,25,12,120
+_id,ennemi,ATK,DEF,PV,rarete
+6afece1556d53523fd02a1d1,Kobold,4,3,30,1
+6afece1556d53523fd02a1ce,Blob,5,3,10,1
+6b24f5bac5b9521cc7c4d6d0,Rat gÃ©ant,5,2,20,1
+6b24f5bac5b9521cc7c4d6cf,Chauve-souris,6,2,15,1
+6afece1556d53523fd02a1d0,Zombie,7,7,60,2
+6b24f5bac5b9521cc7c4d6d1,AraignÃ©e gÃ©ante,9,4,45,2
+6afece1556d53523fd02a1cb,Gobelin,10,5,50,2
+6afece1556d53523fd02a1cf,Squelette,15,7,40,2
+6afece1556d53523fd02a1d5,Gnoll,14,7,75,3
+6afece1556d53523fd02a1d6,Harpie,16,5,75,3
+6b24f5bac5b9521cc7c4d6d2,Golem d'argile,16,12,110,3
+6afece1556d53523fd02a1cd,Troll,17,10,120,3
+6afece1556d53523fd02a1d4,Spectre,18,10,100,3
+6afece1556d53523fd02a1cc,Orc,20,8,100,3
+6afece1556d53523fd02a1d2,Loup-garou,13,13,130,4
+6afece1556d53523fd02a1d3,Vampire,20,12,150,4
+6b24f5bac5b9521cc7c4d6d3,Ogre,24,11,160,4
+6afece1556d53523fd02a1d7,Minotaure,25,12,120,4
+6b24f5bac5b9521cc7c4d6d4,Chevalier noir,26,14,140,4
+6b24f5bac5b9521cc7c4d6d9,Golem colossal,35,25,500,5
+6b24f5bac5b9521cc7c4d6d6,Hydre,38,18,450,5
+6b24f5bac5b9521cc7c4d6d7,Liche,42,16,350,5
+6b24f5bac5b9521cc7c4d6d5,Dragon rouge,45,20,400,5
+6b24f5bac5b9521cc7c4d6d8,Seigneur dÃ©mon,50,22,420,5
+
