@@ -267,19 +267,49 @@ def monstre_attaque_equipe(monstre, equipe):
     return evenements
 
 
+OPTIONS_TOUR = [
+    "Combat",
+    "Objet",
+    "Quitter"
+]
+
+
+def pause_entre_tours():
+    input("Fin du tour, appuyez sur Entrée pour choisir l'action du prochain tour")
+
+
+def recuperer_choix_tour():
+    return recuperer_choix_valide("Que voulez-vous faire ?", OPTIONS_TOUR, message_erreur_choix)
+
+
+def quitter_sans_sauvegarder():
+    fermer_db()
+    print("Fermeture du programme (partie non sauvegardee)")
+    exit()
+
+
+def jouer_tour_combat(joueur, equipe, monstre):
+    evenements = []
+
+    membres_en_vie = recuperer_membres_en_vie(equipe)
+
+    evenements += equipe_attaque_monstre(membres_en_vie, monstre)
+    evenements += monstre_attaque_equipe(monstre, equipe)
+
+    afficher_evenements(joueur, evenements)
+    
+
 def lancer_vague(joueur, equipe, monstre):
     while est_entite_en_vie(monstre) and est_equipe_en_vie(equipe):
-        # TODO: Affichage RICH
-        evenements = []
-
-        membres_en_vie = recuperer_membres_en_vie(equipe)
-
-        evenements += equipe_attaque_monstre(membres_en_vie, monstre)
-        evenements += monstre_attaque_equipe(monstre, equipe)
-
-        afficher_evenements(joueur, evenements)
-
-        # input("")
+        choix = recuperer_choix_tour()
+        if choix == 1:
+            jouer_tour_combat(joueur, equipe, monstre)
+            pause_entre_tours()
+        elif choix == 2:
+            # Objet, rien pour l'instant
+            pass
+        elif choix == 3:
+            quitter_sans_sauvegarder()
 
     return est_equipe_en_vie(equipe)
 
