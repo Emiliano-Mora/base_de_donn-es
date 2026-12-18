@@ -119,6 +119,18 @@ def est_equipe_complete(equipe):
     return len(equipe) >= TAILLE_EQUIPE
 
 
+# APPARITION DES MONSTRES
+#   en fonction de la vague, faire apparaitre un monstre plus ou moins fort
+#   liste des monstres dans la DB : nom, PV, ATK, DEF, rarete (1 à 5)
+#   toutes les x vagues, faire apparaitre un boss (rarete 5)
+#   sinon, limite rarete 4
+
+# APPARITION MULTIPLES
+#   faire apparaitre plusieurs monstres par vague (2 ou 3)
+#   faire apparaitre plusieurs monstres de rarete 1 ou 2
+#   si vague de boss, faire apparaitre un seul monstre de rarete 5
+
+
 #           EQUIPEMENTS ET OBJETS
 #   Importer les objets depuis la DB (collection "objets")
 #     chaque objet : nom, type (arme, armure, potion), bonus ATK, bonus DEF, bonus PV
